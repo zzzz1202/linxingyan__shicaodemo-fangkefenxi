@@ -1,0 +1,17 @@
+$schema: Slideshow
+
+ 
+幻灯片:
+  标题: 课程导入
+  背景颜色: 白
+  内容:
+    - 图片:
+        https://static.cleword.cn/uploads/c4dd772d/fdUNY5rhagsWzXZ4oAijH.webp.jpg
+
+    - 图片:
+        https://static.cleword.cn/uploads/c4dd772d/OaI7WGO0cGywDUm1oYE0S.webp.jpg
+      
+    
+    - 调用: 01课程导入
+  
+ 

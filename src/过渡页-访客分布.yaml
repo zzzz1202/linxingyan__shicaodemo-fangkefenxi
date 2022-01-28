@@ -1,0 +1,13 @@
+$schema: Slideshow
+
+ 
+幻灯片:
+  标题: 访客分布
+  背景颜色: 白
+  内容:
+
+    - 图片:
+        https://static.cleword.cn/uploads/c4dd772d/5aba2DZEWsTQXwSmNEXK4.webp.JPG
+      
+    
+ 
