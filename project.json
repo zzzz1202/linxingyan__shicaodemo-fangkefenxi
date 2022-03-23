@@ -1,6 +1,6 @@
 {
   "name": "实操demo-访客分析",
-  "description": "",
+  "description": "实操课demo",
   "version": "0.0.1",
   "main": "main",
   "input": "src",
@@ -12,5 +12,5 @@
     "name": "Surfer",
     "url": "https://surfer.cleword.cn/#/system"
   },
-  "cover": "https://static.cleword.cn/uploads/73c5e1d7/cPVF1Z5qvV6PAu_TX8JN-.webp.jpg"
+  "cover": "https://static.cleword.cn/uploads/162cc699/8B_VWt1fkjoRyom5psDKJ.webp.png"
 }
